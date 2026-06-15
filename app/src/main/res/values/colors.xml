@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="coxinha_red">#E54832</color>
+    <color name="coxinha_yellow">#F0B128</color>
+    <color name="coxinha_brown">#6A3411</color>
+    <color name="coxinha_cream">#E8DFCF</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>
